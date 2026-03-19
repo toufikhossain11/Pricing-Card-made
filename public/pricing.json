@@ -1,0 +1,44 @@
+[
+    {
+      "id": 1,
+      "name": "Basic",
+      "price": 10,
+      "currency": "USD",
+      "features": [
+        "1 Website",
+        "Basic Support",
+        "10GB Storage",
+        "Fresh condition",
+        "Money Back Granty"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Standard",
+      "price": 20,
+      "currency": "USD",
+      "features": [
+        "5 Websites",
+        "Priority Support",
+        "50GB Storage",
+        "Fresh condition",
+        "Money Back Granty",
+        "Fixed Priced"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Premium",
+      "price": 50,
+      "currency": "USD",
+      "features": [
+        "Unlimited Websites",
+        "24/7 Support",
+        "200GB Storage",
+        "Fresh condition",
+        "Money Back Granty",
+        "Fixed Priced",
+        "3% discount"
+      ]
+    }
+  ]
